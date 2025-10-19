@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>限量贈品活動｜LINE 官方帳號專用落地頁</title>
+  <meta name="description" content="台灣限定，名額有限。此頁提供活動辦法、名額、期間與注意事項；並由 LINE 官方帳號導入索取。" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root { --gold: #C9A227; --gold-2: #F2E6B1; }
+    body { font-family: 'Noto Sans TC', system-ui, -apple-system, Segoe UI, Roboto, 'Helvetica Neue', Arial; }
+    .gold-gradient { background: linear-gradient(135deg, var(--gold-2), var(--gold)); }
+    .card { box-shadow: 0 10px 30px rgba(0,0,0,.08); }
+  </style>
+</head>
+<body class="min-h-screen bg-white text-slate-800">
+  <header class="sticky top-0 z-40 backdrop-blur bg-white/70 border-b border-slate-100">
+    <div class="max-w-5xl mx-auto px-4 py-3 flex items-center justify-between">
+      <div class="flex items-center gap-3">
+        <div class="w-9 h-9 rounded-xl gold-gradient" aria-hidden="true"></div>
+        <span class="font-extrabold tracking-wide text-xl text-slate-900">客服中心</span>
+      </div>
+      <a href="#cta" class="px-4 py-2 rounded-xl border border-amber-300 text-amber-700 hover:bg-amber-50 transition">立即領取</a>
+    </div>
+  </header>
+
+  <section>
+    <div class="max-w-5xl mx-auto px-4 py-14 md:py-20 grid md:grid-cols-2 gap-10 items-center">
+      <div>
+        <h1 class="text-3xl md:text-5xl font-extrabold leading-tight text-slate-900">限量贈品｜台灣限定</h1>
+        <p class="mt-5 text-slate-600">每日名額有限，送完為止。請先閱讀活動辦法，再由 LINE 官方帳號完成領取流程。</p>
+        <div class="mt-6 flex flex-wrap gap-3">
+          <a id="cta" href="https://page.line.me/@832psowj?utm_source=line_oa&utm_medium=organic&utm_campaign=gift_campaign"
+             class="px-5 py-3 rounded-2xl bg-slate-900 text-white hover:bg-slate-800 transition">
+            回到 LINE 對話領取
+          </a>
+          <a href="#rules" class="px-5 py-3 rounded-2xl border border-amber-300 text-amber-800 hover:bg-amber-50 transition">
+            查看活動辦法
+          </a>
+        </div>
+        <p class="mt-3 text-xs text-slate-500">※ 本活動與 LINE / Meta 無關。</p>
+      </div>
+      <div class="card rounded-3xl border border-amber-200 p-6 md:p-8 bg-white">
+        <div class="rounded-2xl h-56 md:h-72 gold-gradient flex items-center justify-center">
+          <span class="text-2xl md:text-3xl font-extrabold text-white drop-shadow">LINE OA 導流專用</span>
+        </div>
+        <ul class="mt-6 grid grid-cols-1 gap-3 text-sm text-slate-700">
+          <li>・活動期間：<strong>10/18–10/31</strong>（或送完為止）</li>
+          <li>・對象：<strong>台灣地區成年人</strong></li>
+          <li>・名額：<strong>每日 100 份</strong>（每人限領一次）</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="rules" class="bg-white">
+    <div class="max-w-5xl mx-auto px-4 py-12">
+      <h2 class="text-2xl md:text-3xl font-extrabold">活動辦法與注意事項</h2>
+      <div class="mt-6 grid md:grid-cols-2 gap-8">
+        <div class="space-y-3 text-slate-700">
+          <p>1) 期間：10/18–10/31（或贈品送完為止）。</p>
+          <p>2) 對象：設籍或居住於台灣之成年人。</p>
+          <p>3) 名額與贈品：每日 100 份；同一人限領一次。</p>
+          <p>4) 領取方式：請回到 LINE 官方帳號對話，依指示完成步驟。</p>
+        </div>
+        <div class="space-y-3 text-slate-700">
+          <p>5) 注意事項：如遇不可抗力，主辦單位得以等值品項替代。</p>
+          <p>6) 個資告知：資料僅用於寄送與客服聯繫，詳見隱私權政策。</p>
+          <p>7) 免責聲明：本活動與 LINE / Meta 無關。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="form" class="bg-slate-50">
+    <div class="max-w-3xl mx-auto px-4 py-12">
+      <div class="card rounded-3xl border border-slate-200 bg-white p-6 md:p-8">
+        <h3 class="text-xl font-bold">線上表單（暫用）</h3>
+        <p class="mt-1 text-sm text-slate-500">若你提供 Google 表單連結，我可替換為 iframe 內嵌。現在先用此表單寄送到你的信箱。</p>
+        <form class="mt-6 grid grid-cols-1 gap-4" action="mailto:you@example.com" method="post" enctype="text/plain">
+          <div>
+            <label class="block text-sm text-slate-600 mb-1">姓名</label>
+            <input required type="text" name="姓名" class="w-full rounded-xl border-slate-300 focus:border-amber-400 focus:ring-amber-300" placeholder="王小明" />
+          </div>
+          <div>
+            <label class="block text-sm text-slate-600 mb-1">Email</label>
+            <input required type="email" name="Email" class="w-full rounded-xl border-slate-300 focus:border-amber-400 focus:ring-amber-300" placeholder="name@example.com" />
+          </div>
+          <div>
+            <label class="block text-sm text-slate-600 mb-1">聯絡電話</label>
+            <input required type="tel" name="電話" class="w-full rounded-xl border-slate-300 focus:border-amber-400 focus:ring-amber-300" placeholder="09xx-xxx-xxx" />
+          </div>
+          <div>
+            <label class="block text-sm text-slate-600 mb-1">寄送地區</label>
+            <select name="地區" class="w-full rounded-xl border-slate-300 focus:border-amber-400 focus:ring-amber-300">
+              <option>台北市</option>
+              <option>新北市</option>
+              <option>桃園市</option>
+              <option>台中市</option>
+              <option>台南市</option>
+              <option>高雄市</option>
+              <option>其他</option>
+            </select>
+          </div>
+          <div>
+            <label class="block text-sm text-slate-600 mb-1">備註</label>
+            <textarea rows="4" name="備註" class="w-full rounded-xl border-slate-300 focus:border-amber-400 focus:ring-amber-300" placeholder="尺寸/顏色或寄送備註…"></textarea>
+          </div>
+          <button type="submit" class="mt-2 inline-flex items-center justify-center px-5 py-3 rounded-2xl bg-slate-900 text-white hover:bg-slate-800 transition">
+            送出資料
+          </button>
+          <p class="text-xs text-slate-400">* 若郵件未自動開啟，建議改用 Google 表單（最穩定）。</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer class="py-10 text-center text-xs text-slate-500">
+    © <span id="y"></span> Customer Care · LINE OA Landing. All rights reserved.
+    <script>document.getElementById('y').textContent = new Date().getFullYear()</script>
+  </footer>
+</body>
+</html>
